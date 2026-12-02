@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="Lucas’s Christmas wish list for Mom and Dad.">
+  <title>Lucas’s Christmas Wish List</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="wishlist.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="winter" aria-hidden="true"></div>
+  <header class="site-header glass">
+    <div class="wordmark"><span class="gift-icon" aria-hidden="true"></span><span>Lucas’s Christmas Wish List</span></div>
+    <span class="header-date" id="year">December 2026</span>
+    <button class="quiet-button" id="rewrap" type="button" hidden><span class="gift-icon" aria-hidden="true"></span> Rewrap gift</button>
+  </header>
+
+  <main>
+    <section class="cover" id="cover" aria-labelledby="cover-title">
+      <div class="wrapping-paper" aria-hidden="true">
+        <div class="paper-half paper-left"></div>
+        <div class="paper-half paper-right"></div>
+      </div>
+      <div class="cover-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> To Mom &amp; Dad <span aria-hidden="true">✦</span></p>
+        <h1 id="cover-title"><span>Lucas’s Christmas</span> <em>Wish List</em></h1>
+      </div>
+      <button class="bow-button" id="unwrap" type="button" aria-controls="wishlist">
+        <span class="bow-stage" aria-hidden="true">
+          <span class="ribbon-band ribbon-band-left"></span>
+          <span class="ribbon-band ribbon-band-right"></span>
+          <span class="bow">
+            <span class="bow-tail bow-tail-left"></span>
+            <span class="bow-tail bow-tail-right"></span>
+            <span class="bow-loop bow-loop-left"></span>
+            <span class="bow-loop bow-loop-right"></span>
+            <span class="bow-knot"></span>
+          </span>
+        </span>
+        <span class="unwrap-label">Untie the bow</span>
+      </button>
+      <noscript><p>Enable JavaScript to untie the bow and see the wish list.</p></noscript>
+    </section>
+
+    <section class="wishlist" id="wishlist" aria-labelledby="wishlist-title" hidden>
+      <div class="list-intro">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Christmas 2026 <span aria-hidden="true">✦</span></p>
+        <h2 id="wishlist-title" tabindex="-1">Lucas’s Christmas <em>Wish List</em></h2>
+        <p>Hi Mom and Dad! Here’s what I’d like for Christmas this year.</p>
+      </div>
+      <div class="list-toolbar">
+        <div class="filters glass" role="group" aria-label="Filter gifts">
+          <button type="button" id="filter-all" aria-pressed="true">All gifts</button>
+          <button type="button" id="filter-sales" aria-pressed="false">On sale</button>
+        </div>
+        <p id="item-count" aria-live="polite"></p>
+      </div>
+      <p class="demo-note" id="demo-note" hidden>Sample gifts, prices and sale details for this preview.</p>
+      <ul class="gift-grid" id="gift-grid"></ul>
+      <p class="empty-state glass" id="empty-state" hidden></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span aria-hidden="true">✧</span> Merry Christmas <span aria-hidden="true">✧</span>
+  </footer>
+
+  <template id="gift-template">
+    <li class="gift-card glass">
+      <div class="gift-photo">
+        <img alt="" loading="lazy" decoding="async">
+        <span class="photo-placeholder" hidden>See photo at retailer</span>
+        <span class="sale-badge" hidden></span>
+      </div>
+      <div class="gift-info">
+        <div class="gift-heading"><h3></h3><p class="price" hidden><span></span><del hidden></del></p></div>
+        <dl class="gift-details" hidden></dl>
+        <p class="sale-note" hidden></p>
+        <a class="shop-link" target="_blank" rel="noopener noreferrer">View item</a>
+      </div>
+    </li>
+  </template>
+</body>
+</html>
