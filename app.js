@@ -70,6 +70,12 @@ function renderGift(gift, sale) {
   }
   details.hidden = details.childElementCount === 0;
 
+  if (gift.note) {
+    const note = card.querySelector(".gift-note");
+    note.textContent = gift.note;
+    note.hidden = false;
+  }
+
   if (sale) {
     const badge = card.querySelector(".sale-badge");
     badge.textContent = "On sale";

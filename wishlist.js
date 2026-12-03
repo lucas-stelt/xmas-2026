@@ -1,6 +1,6 @@
 // Add new gifts to the array below.
 // Optional image can point to a local file (for example, "assets/sweater.jpg") or an HTTPS URL.
-// size, color, price, and sale are optional. Use an ISO timestamp with an offset for sale.endsAt.
+// size, color, price, note, and sale are optional. Use an ISO timestamp with an offset for sale.endsAt.
 window.christmasWishlist = {
   demo: false,
   gifts: [
@@ -97,6 +97,23 @@ window.christmasWishlist = {
       color: "Black",
       price: 88,
       link: "https://shop.lululemon.com/p/m-cotton-blend-waffle-knit-ls-henley/zzrcif6713?color=0001&sz=M&fp=1"
+    },
+    {
+      name: "Sephora Favorites Holiday Mini Deluxe Cologne Sampler",
+      image: "assets/sephora-holiday-mini-deluxe-cologne-sampler.jpg",
+      imageAlt: "Sephora Favorites sampler box with eight mini cologne bottles",
+      price: 98,
+      note: "In-store only. Includes eight minis and a voucher for one eligible full-size bottle.",
+      link: "https://www.sephora.com/product/holiday-mini-deluxe-cologne-sampler-collectors-edition-w-redeemable-voucher-P526183"
+    },
+    {
+      name: "Bellroy Classic Duffel",
+      image: "assets/bellroy-classic-duffel-35l-black.jpg",
+      imageAlt: "Black Bellroy Classic Duffel with carry handles and a shoulder strap",
+      size: "35 L",
+      color: "Black",
+      price: 169,
+      link: "https://www.irvsluggage.com/products/bellroy-classic-duffel-35l-black"
     }
   ]
 };
